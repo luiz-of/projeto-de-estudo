@@ -1,0 +1,15 @@
+<div class="flex justify-content-center align-items-center min-h-screen bg-gray-100">
+  <p-card header="Acesso ao Sistema" [style]="{ width: '380px' }">
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="flex flex-column gap-3">
+      <div class="flex flex-column gap-2">
+        <label for="email">E-mail</label>
+        <input pInputText id="email" formControlName="email" placeholder="admin@email.com" />
+      </div>
+      <div class="flex flex-column gap-2">
+        <label for="password">Senha</label>
+        <p-password id="password" formControlName="password" [feedback]="false" toggleMask="true" />
+      </div>
+      <p-button label="Entrar" type="submit" [disabled]="loginForm.invalid" />
+    </form>
+  </p-card>
+</div>
